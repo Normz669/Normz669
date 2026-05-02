@@ -1,5 +1,11 @@
 ## Hi there 👋
 
+<p align="left">
+  <img src="https://api.boot.dev/v1/users/public/24d41fa1-17ae-412e-9ac6-496d1bf24b44/thumbnail" >
+</p>
+
+I'm new to the development commmunity and am trying to learn to shift careers later in life
+
 <!--
 **Normz669/Normz669** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
